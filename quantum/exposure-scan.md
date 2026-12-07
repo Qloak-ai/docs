@@ -29,4 +29,4 @@ The result can be saved or shared as a picture. The address is left off the pict
 
 ## What to do with the answer
 
-Nothing is urgent: no quantum computer can recover a key today. If you want to move funds off exposed keys ahead of time, the [Qloak Vault](../qloak-vault/README.md) and Ghost's [Vault Mover](../agent/vault-mover.md) are built for that. Both are beta and not live yet.
+Nothing is urgent: no quantum computer can recover a key today. If you want to move funds off exposed keys ahead of time, the [Qloak Vault](../qloak-vault/README.md) and Ghost's [Vault Mover](../agent/vault-mover.md) are built for that. Both are beta: vaults are open on the EVM chains with a $500 cap per vault, and the Vault Mover is described on its page. To plan a move yourself, as unsigned transactions you sign in your own wallet, use [quantum-move](../repos/quantum-move.md) or the [Move](https://qloak-ai.xyz/move) page.

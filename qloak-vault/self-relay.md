@@ -2,7 +2,7 @@
 
 Anyone can relay a Qloak Vault transaction. If the Qloak site disappeared, your vault would still work.
 
-> Qloak Vaults are not live yet; the SDK and the export arrive with them.
+> Qloak Vaults are live in beta on the EVM chains. The verifier, the signer and the scheme are open source in [quantum-kit](https://github.com/Qloak-ai/quantum-kit).
 
 ## How a relay works
 
