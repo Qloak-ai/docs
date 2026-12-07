@@ -1,6 +1,6 @@
 # Stable
 
-> **Launching: coming soon.** The Qloak contracts are not deployed here yet. Trading works today.
+> **Launching: coming soon.** The Qloak launch contracts are not deployed here yet. Trading works today.
 
 | | |
 | --- | --- |
@@ -8,6 +8,7 @@
 | Gas coin | USDT0 |
 | Explorer | [stablescan.xyz](https://stablescan.xyz) |
 | Launching | Coming soon (after a Uniswap v4 check) |
+| Qloak Vault | Factory deployed; beta, $500 cap per vault, not open here yet (see [/vault](https://qloak-ai.xyz/vault)) |
 
 ## Trading
 
@@ -15,7 +16,9 @@ Pick Stable in the chain dropdown and Discover, the Trenches (the launch feed), 
 
 ## Launching
 
-Launching opens here once the Qloak contracts are deployed and tested on this chain, after a Uniswap v4 check. The launch page shows the addresses the contracts will have, worked out from the deployer's next transactions, so anyone can check them before the deploy.
+Launching opens here once the Qloak launch contracts are deployed and tested on this chain, after a Uniswap v4 check.
+
+The Qloak Vault factory is already deployed on Stable: [`0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF`](https://stablescan.xyz/address/0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF).
 
 ## Public RPC endpoints
 
