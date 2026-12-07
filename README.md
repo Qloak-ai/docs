@@ -41,7 +41,7 @@ These are the docs of [qloak-ai.xyz](https://qloak-ai.xyz) in plain Markdown.
 
 ## Open source
 
-New repositories on [github.com/Qloak-ai](https://github.com/Qloak-ai). Each is beta or research; none is audited.
+New repositories on [github.com/Qloak-ai](https://github.com/Qloak-ai) ([overview](repos/README.md)). Each is beta or research; none is audited.
 
 - [qloak-account-starknet](repos/qloak-account-starknet.md): a Starknet account signed by hash-based one-time keys
 - [stark-reserves](repos/stark-reserves.md): STARK proofs of reserves, card float and vault totals, checked in the browser
