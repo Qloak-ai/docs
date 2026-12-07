@@ -1,23 +1,23 @@
 # Chains
 
-Qloak lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching opens chain by chain, once the Qloak contracts are deployed and tested there.
+Qloak lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching is live on Solana (through Pump.fun) and on ten EVM chains on the Qloak contracts, deployed December 6, 2026 at the same addresses on every chain. The Qloak Vault factory is deployed on twelve EVM chains; [/vault](https://qloak-ai.xyz/vault) shows where vaults are open.
 
 | Chain | Gas coin | Launching |
 | --- | --- | --- |
 | [Solana](solana.md) | SOL | Live, through Pump.fun |
 | [Elysium](elysium.md) | HYPE | Live, on the Qloak contracts |
-| [BNB Chain](bsc.md) | BNB | Coming soon (contracts deployed and verified; launches not switched on yet) |
-| [HyperEVM](hyperevm.md) | HYPE | Coming soon |
-| [Base](base.md) | ETH | Coming soon |
+| [BNB Chain](bsc.md) | BNB | Live, on the Qloak contracts |
+| [HyperEVM](hyperevm.md) | HYPE | Live, on the Qloak contracts |
+| [Base](base.md) | ETH | Live, on the Qloak contracts |
 | [Ethereum](ethereum.md) | ETH | Coming soon |
-| [Robinhood Chain](robinhood.md) | ETH | Coming soon |
-| [Arbitrum](arbitrum.md) | ETH | Coming soon |
-| [Avalanche](avalanche.md) | AVAX | Coming soon |
-| [Arc](arc.md) | USDC | Coming soon |
-| [Monad](monad.md) | MON | Coming soon (after a rehearsal) |
-| [X Layer](xlayer.md) | OKB | Coming soon (after a rehearsal) |
+| [Robinhood Chain](robinhood.md) | ETH | Live, on the Qloak contracts |
+| [Arbitrum](arbitrum.md) | ETH | Live, on the Qloak contracts |
+| [Avalanche](avalanche.md) | AVAX | Live, on the Qloak contracts |
+| [Arc](arc.md) | USDC | Coming soon (contracts deployed, launches held) |
+| [Monad](monad.md) | MON | Live, on the Qloak contracts |
+| [X Layer](xlayer.md) | OKB | Live, on the Qloak contracts |
 | [Stable](stable.md) | USDT0 | Coming soon (after a Uniswap v4 check) |
-| [MegaETH](megaeth.md) | ETH | Coming soon (after a Uniswap v4 check) |
+| [MegaETH](megaeth.md) | ETH | Live, on the Qloak contracts |
 | [Tron](tron.md) | TRX | Trading only, no launches planned |
 
 [Public RPC endpoints for every chain](public-rpcs.md)
