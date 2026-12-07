@@ -1,6 +1,6 @@
 # Chains
 
-Qloak lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching is live on Solana (through Pump.fun) and on ten EVM chains on the Qloak contracts, deployed December 6, 2026 at the same addresses on every chain. The Qloak Vault factory is deployed on twelve EVM chains; [/vault](https://qloak-ai.xyz/vault) shows where vaults are open.
+Qloak lists fifteen chains, Solana first. Every chain trades from the same account with its own gas coin. Launching is live on Solana (through Pump.fun) and on ten EVM chains on the Qloak contracts, deployed in December 2026 at the same addresses on every chain. The Qloak Vault factory is deployed on twelve EVM chains; [/vault](https://qloak-ai.xyz/vault) shows where vaults are open.
 
 | Chain | Gas coin | Launching |
 | --- | --- | --- |

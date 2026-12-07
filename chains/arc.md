@@ -31,7 +31,7 @@ The Qloak launch contracts are deployed on Arc (Uniswap v4) at the same addresse
 | Token deployer | [`0x17e92e9AfB389faA8Dd7eC601862D7825112bA61`](https://explorer.arc.io/address/0x17e92e9AfB389faA8Dd7eC601862D7825112bA61) |
 | Qloak Vault factory | [`0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF`](https://explorer.arc.io/address/0x8a59Bf08A900Cc93e2df97A2Ed43490f5aB96DaF) |
 
-Deployed December 6, 2026. No outside audit yet.
+Deployed December 2026. No outside audit yet.
 
 ## Public RPC endpoints
 
