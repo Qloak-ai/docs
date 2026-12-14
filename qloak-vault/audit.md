@@ -1,6 +1,6 @@
 # Audit status
 
-The Qloak Vault is a beta. It has **not** been audited by an outside firm yet. The factory was deployed on twelve EVM chains in December 2026, and vaults are open in beta on ten of them.
+The Qloak Vault is a beta. It has **not** been audited by an outside firm yet. The factory was deployed on twelve EVM chains in December 2026, and the beta opens chain by chain; [/vault](https://qloak-ai.xyz/vault) shows where it is open now.
 
 ## Until the audit
 

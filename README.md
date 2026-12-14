@@ -1,30 +1,14 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="brand/qloak-lockup-on-dark.svg">
-    <img src="brand/qloak-lockup-on-light.svg" alt="Qloak" width="360">
-  </picture>
-</p>
+<p align="center"><img src=".github/preview.png" alt="Qloak docs" width="100%"></p>
 
-<p align="center">
-  <b>Qloak docs</b><br>
-  Math a quantum computer can't break.
-</p>
+# Qloak docs
 
-<p align="center">
-  <a href="https://qloak-ai.xyz">qloak-ai.xyz</a> ·
-  <a href="quantum/README.md">Quantum</a> ·
-  <a href="qloak-vault/README.md">Qloak Vault</a> ·
-  <a href="agent/README.md">Ghost</a> ·
-  <a href="launch/README.md">Launch</a> ·
-  <a href="chains/README.md">Chains</a> ·
-  <a href="safety.md">Safety</a>
-</p>
+The documentation of [qloak-ai.xyz](https://qloak-ai.xyz), in plain Markdown. **Math a quantum computer can't break.**
 
-Qloak checks whether your wallet's key is exposed to a future quantum computer, keeps funds in a quantum-resistant Qloak Vault whose keys rest on hashes, and is a trading terminal and launchpad on fifteen chains, Solana first. Find the coins that are moving, trade them with each chain's own coin from one account, and launch your own coin with a fee rule you choose. Ghost, the Qloak agent, runs on your own computer.
+[qloak-ai.xyz](https://qloak-ai.xyz) · [X](https://x.com/qloakai) · [All repos](https://github.com/Qloak-ai)
 
-These are the docs of [qloak-ai.xyz](https://qloak-ai.xyz) in plain Markdown.
+Qloak checks whether your wallet's key is exposed to a future quantum computer, keeps funds in a quantum-resistant Qloak Vault whose keys rest on hashes, and is a trading terminal and launchpad on fifteen chains, Solana first. Find the coins that are moving, trade them with each chain's own coin from one account, and launch your own coin with a fee rule you choose. Ghost, the Qloak desktop agent for your own computer, is coming soon.
 
-> **Beta.** The launch contracts have no outside audit yet. The Qloak Vault is live in beta on the EVM chains, unaudited, with a $500 cap per vault enforced by the site. QLK is not launched. Ghost has never run live trading. Dates on the roadmap are targets. Nothing here is financial advice.
+> **Beta.** The launch contracts have no outside audit yet. The Qloak Vault is live in beta on the EVM chains, unaudited, with a $500 cap per vault enforced by the site. QLK is not launched. Ghost is coming soon and has never run live trading. Dates on the roadmap are targets. Nothing here is financial advice.
 
 ## Quantum
 
@@ -51,7 +35,7 @@ New repositories on [github.com/Qloak-ai](https://github.com/Qloak-ai) ([overvie
 
 ## Ghost, the desktop agent (Mac, Windows, Linux)
 
-- [What it is and how to install it](agent/README.md)
+- [What it is, and what it will need](agent/README.md) (coming soon: no download yet)
 - [Safety: keys stay on your machine](agent/safety.md)
 - [RPC failover](agent/rpc-failover.md)
 - [Vault Mover](agent/vault-mover.md) (beta, $500 cap per vault)
@@ -95,14 +79,15 @@ New repositories on [github.com/Qloak-ai](https://github.com/Qloak-ai) ([overvie
 - [Reserves and proofs](proofs/README.md): QLK backing and STARK proofs
 - [Roadmap](roadmap.md): December 2026 to June 2027, dates are targets
 - [Safety](safety.md): security, risks, terms
-- [Brand](brand/README.md): the Qloak and Ghost marks
+- [Sign in with a wallet](wallet-sign-in.md): one signed message, nothing moves
+- [Brand](brand/README.md): the Q mark, colours and type
 
 ## Getting started on the site
 
 1. **Look around.** No account needed: the [Quantum Exposure Scan](https://qloak-ai.xyz/scan), Discover (what is moving, by the hour) and the Trenches (the launch feed: new, almost bonded and migrated coins).
-2. **Log in** with X or GitHub. One account covers the terminal, your wallets, your launches and the agent remote.
+2. **Log in** with X or GitHub, or [sign in with a wallet](wallet-sign-in.md). One account covers the terminal, your wallets, your launches and the agent remote.
 3. **Fund a wallet** with the chain's own coin: HYPE on Elysium, BNB on BNB Chain, SOL on Solana, and so on.
 4. **Trade or launch.** See [Chains](chains/README.md#trading) and [Launching a coin](launch/README.md).
-5. **Add the agent.** See [Ghost](agent/README.md).
+5. **Add the agent** once it is out. See [Ghost](agent/README.md).
 
-Qloak has no social accounts. Anything claiming to be Qloak elsewhere is not ours.
+Qloak's only social account is [@qloakai on X](https://x.com/qloakai), and its code is on [github.com/Qloak-ai](https://github.com/Qloak-ai). Anything else claiming to be Qloak is not ours.

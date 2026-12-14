@@ -1,24 +1,29 @@
 # Brand
 
-The Qloak mark is a ginkgo leaf whose veins are a binary Merkle tree: the stem is the root, the vein tips are one-time keys, and one tip lit gold is the next key. **Math a quantum computer can't break.** The wordmark is QLOAK in a stencil face.
-
-Ghost, the desktop agent, has its own mark from the same geometry.
+The Qloak mark is a Q made of eight arc segments with a tail, one segment lit in the accent colour: a cloak over
+keys. Calm, dark ground, one violet accent. **Math a quantum computer can't break.**
 
 | File | What |
 | --- | --- |
-| `qloak-mark-on-light.svg`, `qloak-mark-on-dark.svg` | The Qloak mark |
-| `qloak-wordmark-on-light.svg`, `qloak-wordmark-on-dark.svg` | The QLOAK wordmark |
-| `qloak-lockup-on-light.svg`, `qloak-lockup-on-dark.svg` | Mark and wordmark together |
-| `ghost-mark-on-light.svg`, `ghost-mark-on-dark.svg` | The Ghost mark |
-| `ghost-wordmark-on-light.svg`, `ghost-wordmark-on-dark.svg` | The Ghost wordmark |
-| `ghost-lockup-on-light.svg`, `ghost-lockup-on-dark.svg` | Mark and wordmark together |
+| `mark-color.svg` | The mark in colour, for dark backgrounds |
+| `mark-color-day.svg` | The mark in colour, for light backgrounds |
+| `mark.svg` | The mark in one colour |
+| `lockup-starlight.svg` | Mark and wordmark, for dark backgrounds |
+| `lockup-ink.svg` | Mark and wordmark, for light backgrounds |
 
-`on-light` files are for light backgrounds, `on-dark` for dark ones.
+| What | Value |
+| --- | --- |
+| Ground / panel / text (dark) | `#08090D` / `#12151C` / `#ECEEF4` |
+| Accent (dark / light) | `#9B8CFF` / `#6A55F0` |
+| Ground / text (light) | `#F3F4F7` / `#0B0C12` |
+| Typeface | Space Grotesk (SIL Open Font License), 300 to 700 |
+| Wordmark | lower-case "qloak", weight 700, tracking -0.03em |
+
+Keep the mark square with even padding; app icons put it on the dark ground. Ghost, the desktop agent, uses the same
+mark.
 
 <p>
-  <img src="qloak-lockup-on-light.svg" alt="Qloak" width="280">
-  &nbsp;
-  <img src="ghost-lockup-on-light.svg" alt="Ghost" width="220">
+  <img src="lockup-ink.svg" alt="Qloak" width="300">
 </p>
 
 Please do not change the marks, use them for another project, or use them in a way that suggests Qloak endorses you.

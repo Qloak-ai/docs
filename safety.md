@@ -54,7 +54,7 @@ Memecoins are among the riskiest things you can buy.
 
 ## Staying safe
 
-- **Qloak has no social accounts.** Anything elsewhere that claims to be Qloak is not ours. The site and these docs are the place for answers.
+- **Qloak's only social account is [@qloakai on X](https://x.com/qloakai)**, and its code is on [github.com/Qloak-ai](https://github.com/Qloak-ai). Anything else that claims to be Qloak is not ours, and no one from Qloak will message you first. The site and these docs are the place for answers.
 - **Never give a private key or a recovery phrase to anyone.** Nobody from Qloak will ever ask for one.
 - **Is there a QLK token?** Not yet. Only the one shown on the front page of qloak-ai.xyz, when there is one, is ours. Any other coin that calls itself the QLK token is not.
 - **Being named by a coin is not an endorsement.** Anyone can launch a coin that pays any X or GitHub account.

@@ -1,6 +1,6 @@
 # The phone remote
 
-With the [agent remote](https://qloak-ai.xyz/agent) you can watch, chat with and steer Ghost from your phone. The agent runs on your computer; the remote only talks to it.
+With the [agent remote](https://qloak-ai.xyz/agent) you can watch, chat with and steer Ghost from your phone. The agent runs on your computer; the remote only talks to it. Ghost is coming soon.
 
 ## Pairing
 
